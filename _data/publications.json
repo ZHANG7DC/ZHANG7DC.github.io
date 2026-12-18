@@ -1,5 +1,17 @@
 [
   {
+    "title": "Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction",
+    "authors": "<strong>Dichang Zhang</strong>, Zhen Wei, Aobo Yang, Yiren Shen, Christian Santoni, Ali Khosronejad, Pascal Fua, Dimitris Samaras",
+    "venue": "ACM Transactions on AI for Science (TAIS). Accepted for publication.",
+    "selected": false,
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/ZHANG7DC/Masked-Pretrained-CNN-for-Few-Shot-Fluid-Flow-Super-Fidelity"
+      }
+    ]
+  },
+  {
     "title": "A General-Purpose VLM Can Teach an Astronomy Foundation Model to Better Recognize Galaxy Morphology",
     "authors": "<strong>Dichang Zhang</strong>, Jiaqi Deng, Yixuan Shao, Yuanpeng Liu, Jiali Cui, Zhiqiang Lao, Heather Yu, Liang Peng, Simon Birrer, Dimitris Samaras",
     "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2027. Accepted for publication.",
@@ -20,7 +32,7 @@
   {
     "title": "COSMIO: A Benchmark for Cross-Survey Modality Imputation",
     "authors": "<strong>Dichang Zhang</strong>, Yixuan Shao, Jiaqi Deng, Jiali Cui, Haotian Yin, Yuanpeng Liu, Xiang Gao, Zhiqiang Lao, Heather Yu, Simon Birrer, Dimitris Samaras",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026. Accepted for publication.",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026.",
     "selected": true,
     "image": "/assets/cosmio.jpg",
     "alt": "COSMIO cross-survey modality imputation benchmark overview",
@@ -38,7 +50,7 @@
   {
     "title": "Diffeomorphism-Informed 3D Gaussian Splattings via Screen-Space Optimal Transport (OT)",
     "authors": "Xiang Gao, Xiaoping Zhu, Xinmu Wang, Yuanpeng Liu, Haotian Yin, <strong>Dichang Zhang</strong>, Yazheng Chen, Yue Wang, Yubin Zhou, Yu Guo, Wei Chen, David Gu, Xinyu Song, Heather Yu",
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026. Accepted for publication.",
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026.",
     "selected": false,
     "links": []
   },
