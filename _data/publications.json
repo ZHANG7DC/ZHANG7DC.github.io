@@ -6,6 +6,10 @@
     "selected": false,
     "links": [
       {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2612.29844"
+      },
+      {
         "label": "Code",
         "url": "https://github.com/ZHANG7DC/Masked-Pretrained-CNN-for-Few-Shot-Fluid-Flow-Super-Fidelity"
       }
